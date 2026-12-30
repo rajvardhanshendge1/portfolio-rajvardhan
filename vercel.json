@@ -1,0 +1,9 @@
+{
+  "framework": "vite",
+  "rewrites": [
+    {"source": "/work", "destination": "/index.html"},
+    {"source": "/thoughts", "destination": "/index.html"},
+    {"source": "/rv", "destination": "/index.html"},
+    {"source": "/about", "destination": "/index.html"}
+  ]
+}
